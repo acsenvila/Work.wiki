@@ -1,4 +1,6 @@
 # Welcome to Alex and Aihua's wiki for Python Deep Learning!
+Below you will find youtube link and screenshots of the project.
+
 This first lab was a beast.  OMG...Too much to chew at once.  Here are the screenshots of each questions below, giving a synopsis of the output.  Enjoy the masterpiece, Hey!!!  Not mediocrity, but a tapestry of efforts :)
 
 [YouTube Video Q1](https://youtu.be/xppAd6HkdVU)
